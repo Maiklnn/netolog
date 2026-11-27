@@ -20,7 +20,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="038fd028-92f2-4fcd-ac68-b34b3ce777e1" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/deployment.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,24 +46,24 @@
     <property name="WebServerToolWindowPanel.toolwindow.show.date" value="true" />
     <property name="WebServerToolWindowPanel.toolwindow.show.permissions" value="false" />
     <property name="WebServerToolWindowPanel.toolwindow.show.size" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/ML/05. Машинное обучение и нейросети/06 Нейросети в PyTorch MLP обучение нейросетей" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/ML/06 LLM в разработке" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="vue.rearranger.settings.migration" value="true" />
   </component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке" />
+      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\06 Нейросети в PyTorch MLP обучение нейросетей" />
+      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\05. ML-pipeline и эксперименты" />
+      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\04. Метрики и валидация моделей" />
+      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\aiml-5 Практика обучения модели" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети" />
       <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами\03. Агент-советник из нескольких агентов\files" />
       <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами" />
       <recent name="D:\Документы\Manual\Нитология\sys_admin\12. Диплом\project" />
       <recent name="D:\Документы\Manual\Нитология\sys_admin\07. Автоматизация и CI_CD\04. Подъем инфраструктуры в облаке\files\Вспомогательные файлы" />
-    </key>
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\06 Нейросети в PyTorch MLP обучение нейросетей" />
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\05. ML-pipeline и эксперименты" />
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\04. Метрики и валидация моделей" />
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\aiml-5 Практика обучения модели" />
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети" />
     </key>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
@@ -121,6 +120,12 @@
       <workItem from="1791982070280" duration="602000" />
       <workItem from="1792126259676" duration="9441000" />
       <workItem from="1793596287258" duration="594000" />
+      <workItem from="1794878384441" duration="1078000" />
+      <workItem from="1794896242504" duration="9205000" />
+      <workItem from="1795395081486" duration="615000" />
+      <workItem from="1795499764748" duration="4124000" />
+      <workItem from="1795593612433" duration="4083000" />
+      <workItem from="1795696761282" duration="4934000" />
     </task>
     <servers />
   </component>
@@ -140,19 +145,20 @@
     <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="-4841" y="191" key="#Deployment" timestamp="1788424666708">
-      <screen x="-5360" y="0" width="1920" height="1040" />
+    <state x="519" y="191" key="#Deployment" timestamp="1795141401925">
+      <screen x="0" y="0" width="1920" height="1040" />
     </state>
     <state x="-2510" y="257" key="#Deployment/0.0.1920.1040/-3440.0.3440.1400/-5360.0.1920.1040@-3440.0.3440.1400" timestamp="1787759452478" />
     <state x="-2510" y="257" key="#Deployment/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@-3440.0.3440.1400" timestamp="1787863313085" />
     <state x="-4841" y="191" key="#Deployment/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@-5360.0.1920.1040" timestamp="1788424666708" />
-    <state x="519" y="191" key="#Deployment/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@0.0.1920.1040" timestamp="1787944451319" />
-    <state x="-4858" y="178" key="#SSH_Configurations" timestamp="1788424323341">
-      <screen x="-5360" y="0" width="1920" height="1040" />
+    <state x="519" y="191" key="#Deployment/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@0.0.1920.1040" timestamp="1795141401925" />
+    <state x="593" y="330" key="#SSH_Configurations" timestamp="1795141400752">
+      <screen x="0" y="0" width="1920" height="1040" />
     </state>
     <state x="-2541" y="240" key="#SSH_Configurations/0.0.1920.1040/-3440.0.3440.1400/-5360.0.1920.1040@-3440.0.3440.1400" timestamp="1787759450760" />
     <state x="-2541" y="240" key="#SSH_Configurations/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@-3440.0.3440.1400" timestamp="1787863311027" />
     <state x="-4858" y="178" key="#SSH_Configurations/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@-5360.0.1920.1040" timestamp="1788424323341" />
+    <state x="593" y="330" key="#SSH_Configurations/0.0.1920.1040/-5360.0.1920.1040/-3440.0.3440.1400@0.0.1920.1040" timestamp="1795141400752" />
     <state x="-2173" y="433" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1793031113532">
       <screen x="-3440" y="0" width="3440" height="1400" />
     </state>
