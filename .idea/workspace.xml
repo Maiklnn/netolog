@@ -19,9 +19,7 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="038fd028-92f2-4fcd-ac68-b34b3ce777e1" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="038fd028-92f2-4fcd-ac68-b34b3ce777e1" name="Default Changelist" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,19 +49,19 @@
     <property name="vue.rearranger.settings.migration" value="true" />
   </component>
   <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке\01.  Работа с LLM через API\task" />
+      <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке\01.  Работа с LLM через API" />
+      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети" />
+      <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами\03. Агент-советник из нескольких агентов\files" />
+      <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами" />
+    </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\06 Нейросети в PyTorch MLP обучение нейросетей" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\05. ML-pipeline и эксперименты" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\04. Метрики и валидация моделей" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\aiml-5 Практика обучения модели" />
-    </key>
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети" />
-      <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами\03. Агент-советник из нескольких агентов\files" />
-      <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами" />
-      <recent name="D:\Документы\Manual\Нитология\sys_admin\12. Диплом\project" />
-      <recent name="D:\Документы\Manual\Нитология\sys_admin\07. Автоматизация и CI_CD\04. Подъем инфраструктуры в облаке\files\Вспомогательные файлы" />
     </key>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
@@ -125,7 +123,7 @@
       <workItem from="1795395081486" duration="615000" />
       <workItem from="1795499764748" duration="4124000" />
       <workItem from="1795593612433" duration="4083000" />
-      <workItem from="1795696761282" duration="4934000" />
+      <workItem from="1795696761282" duration="5626000" />
     </task>
     <servers />
   </component>
