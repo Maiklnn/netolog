@@ -19,7 +19,9 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="038fd028-92f2-4fcd-ac68-b34b3ce777e1" name="Default Changelist" comment="" />
+    <list default="true" id="038fd028-92f2-4fcd-ac68-b34b3ce777e1" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -44,7 +46,7 @@
     <property name="WebServerToolWindowPanel.toolwindow.show.date" value="true" />
     <property name="WebServerToolWindowPanel.toolwindow.show.permissions" value="false" />
     <property name="WebServerToolWindowPanel.toolwindow.show.size" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/ML/06 LLM в разработке" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/ML/06 LLM в разработке/02. Анонимизация корпоративных данных" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="vue.rearranger.settings.migration" value="true" />
   </component>
@@ -57,11 +59,11 @@
       <recent name="D:\Документы\Manual\Нитология\ИИ-агенты\02. Автоматизация с ИИ агентами" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке\02. Анонимизация корпоративных данных" />
       <recent name="D:\Документы\Manual\Нитология\ML\06 LLM в разработке" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\06 Нейросети в PyTorch MLP обучение нейросетей" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\05. ML-pipeline и эксперименты" />
       <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\04. Метрики и валидация моделей" />
-      <recent name="D:\Документы\Manual\Нитология\ML\05. Машинное обучение и нейросети\aiml-5 Практика обучения модели" />
     </key>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
@@ -123,7 +125,8 @@
       <workItem from="1795395081486" duration="615000" />
       <workItem from="1795499764748" duration="4124000" />
       <workItem from="1795593612433" duration="4083000" />
-      <workItem from="1795696761282" duration="5626000" />
+      <workItem from="1795696761282" duration="8024000" />
+      <workItem from="1795764033021" duration="2453000" />
     </task>
     <servers />
   </component>
